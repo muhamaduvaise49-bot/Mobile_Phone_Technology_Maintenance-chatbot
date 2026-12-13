@@ -6,3 +6,8 @@ Mobile_Phone_Technology_Maintenance/
 ├── README.md
 ├── .env                 (keep this private)
 └── other project files
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
